@@ -2,16 +2,18 @@ name: Generate Pac-Man Contribution Graph
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Runs every 12 hours
-  workflow_dispatch:      # Allows manual runs
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
   push:
     branches:
-      - main              # Change to 'master' if your default branch is master
+      - main
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-pacman-contrib
+    timeout-minutes: 20
+    permissions:
+      contents: write   # this was missing
     steps:
       - name: Generate Pac-Man Contribution Graph
         uses: abozanona/pacman-contribution-graph@main
