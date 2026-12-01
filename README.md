@@ -15,44 +15,44 @@
 ### 👨‍💻 About Me
 
 - 🎓 Diploma in Computer Science student
-- 🔨 Building full-stack web apps with **PHP + MySQL**, and now a mobile app with **React Native + Expo**
-- 🤖 Exploring how to bring **AI** into everyday apps, starting with ReTrack
-- 🌱 Currently strengthening my **JavaScript** and **React** skills
-- 💼 Open to internship opportunities 
+- 🔨 Building full-stack web apps with PHP + MySQL, and now a mobile app with React Native + Expo
+- 🤖 Exploring how to bring AI into everyday apps, starting with ReTrack
+- 🌱 Currently strengthening my JavaScript and React skills
+- 💼 Open to internship opportunities
 
 ### 🚀 Featured Projects
 
 | Project | What it does | Tech |
 |---|---|---|
-| **ReTrack** | AI-powered receipt tracking app that helps you keep tabs on your spending | React Native, Expo, Firebase |
-| **ITMS** | Information and Training Management System for managing training records and information in one place | PHP, MySQL, JavaScript, CSS |
-| **Fitnity** | Fitness and membership management web app for gyms | PHP, MySQL, JavaScript CSS |
+| ReTrack | AI-powered receipt tracking app that helps you keep tabs on your spending | React Native, Expo, Firebase |
+| ITMS | Industrial Training Management System for managing training records and information in one place | PHP, MySQL, JavaScript, CSS |
+| Fitnity | Fitness and membership management web app for gyms | PHP, MySQL, JavaScript, CSS |
 
 <!-- LATER: once the repos are public, turn each name into a link, for example:
-     | [**ReTrack**](https://github.com/Afiqz586/YOUR-REPO-NAME) | ...
+     | [ReTrack](https://github.com/Afiqz586/YOUR-REPO-NAME) | ...
      You can also add a screenshot under the table:
      <p align="center"><img src="screenshots/retrack.png" width="300" alt="ReTrack app screenshot" /></p> -->
 
-### 🛠️ Tech Stack
+### 🛠 Tech Stack
 
-**Languages & Frontend**
+Languages & Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,php,js,html,css" alt="C++, Python, PHP, JavaScript, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=cpp,php,js,html,css" alt="C++, PHP, JavaScript, HTML, CSS" />
 </p>
 
-**Database & Tools**
+Database & Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,firebase" alt="MySQL, Git, GitHub, VS Code, Firebase" />
 </p>
 
-**Currently Exploring**
+Currently Exploring
 
 <p>
-  <img src=“https://skillicons.dev/icons?i=react,python&theme=dark” alt=“React and Python” />
-  <img src=“https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white” alt=“NumPy” />
-  <img src=“https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white” alt=“Pandas” />
+  <img src="https://skillicons.dev/icons?i=react,python&theme=dark" alt="React and Python" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
 ### 📊 GitHub Stats
@@ -82,5 +82,8 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Afiqz586/Afiqz586/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Afiqz586/Afiqz586/output/pacman-contribution-graph-dark.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Afiqz586/Afiqz586/output/pacman-contribution-graph.svg">
+  </picture>
 </p>
