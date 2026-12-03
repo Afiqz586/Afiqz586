@@ -53,6 +53,8 @@ Currently Exploring
   <img src="https://skillicons.dev/icons?i=react,python&theme=dark" alt="React and Python" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src=“https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge” alt=“Laragon” />
+  <img src=“https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white” alt=“Oracle” />
 </p>
 
 ### 📊 GitHub Stats
